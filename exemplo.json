@@ -1,0 +1,33 @@
+[
+  {
+    "id": "MODELO-1",
+    "name": "Casa do Cajueiro",
+    "city": "Eusébio",
+    "district": "Coité",
+    "type": "Casa",
+    "purpose": "Comprar",
+    "price": 936000,
+    "area": 180,
+    "rooms": 3,
+    "suites": 1,
+    "baths": 3,
+    "parking": 2,
+    "fee": 350,
+    "features": [
+      "Piscina",
+      "Área gourmet",
+      "Condomínio fechado",
+      "Varanda",
+      "Aceita financiamento",
+      "Pronto para morar"
+    ],
+    "photos": [
+      1,
+      2,
+      6
+    ],
+    "description": "A sala se abre para o jardim e a área de lazer. A cozinha integrada aproxima quem prepara a refeição de quem está à mesa.",
+    "status": "Rascunho",
+    "featured": true
+  }
+]

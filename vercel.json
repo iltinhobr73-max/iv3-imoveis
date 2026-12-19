@@ -1,0 +1,1 @@
+{"framework":null,"buildCommand":"node build.js","outputDirectory":"public","functions":{"api/index.js":{"includeFiles":"{*.ejs,schema.sql,redirects.json}"}},"rewrites":[{"source":"/(.*)","destination":"/api/index"}]}
